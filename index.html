@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NAAC Criteria Data Entry Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== HEADER WITH LOGO ===== -->
+<div class="header">
+  <img
+    src="https://www.brainwareuniversity.ac.in/images/logo.png"
+    alt="Brainware University Logo"
+    class="logo"
+  >
+  <div class="header-text">
+    <h1>NAAC Criteria Data Entry Dashboard</h1>
+    <p>Brainware University</p>
+  </div>
+</div>
+
+<!-- ===== FORM CARD ===== -->
+<div class="card">
+
+  <form id="naacForm" class="form-grid">
+
+    <!-- Criteria -->
+    <label for="criteria">Criteria</label>
+    <select id="criteria" required></select>
+
+    <!-- Metric -->
+    <label for="metric">Metric</label>
+    <select id="metric" required></select>
+
+    <!-- Description -->
+    <label for="description">Description</label>
+    <select id="description" required></select>
+
+    <!-- Documents Required -->
+    <label for="documents">Documents Required</label>
+    <select id="documents" required></select>
+
+    <!-- Department -->
+    <label for="department">Department</label>
+    <select id="department" required>
+      <option value="">Select Department</option>
+      <option>ALL</option>
+      <option>CSE</option>
+      <option>ECE</option>
+      <option>AHS</option>
+      <option>HM</option>
+      <option>PHARMA</option>
+      <option>LAW</option>
+      <option>MGNT</option>
+      <option>CSS</option>
+    </select>
+
+    <!-- AY -->
+    <label for="ay22">AY 2022–23</label>
+    <select id="ay22">
+      <option>Not Started</option>
+      <option>In Progress</option>
+      <option>Completed</option>
+    </select>
+
+    <label for="ay23">AY 2023–24</label>
+    <select id="ay23">
+      <option>Not Started</option>
+      <option>In Progress</option>
+      <option>Completed</option>
+    </select>
+
+    <label for="ay24">AY 2024–25</label>
+    <select id="ay24">
+      <option>Not Started</option>
+      <option>In Progress</option>
+      <option>Completed</option>
+    </select>
+
+    <!-- Remark -->
+    <label for="remark">Remark</label>
+    <textarea id="remark" placeholder="Optional remarks"></textarea>
+
+    <!-- Document Link -->
+    <label for="link">Link to Document (Server)</label>
+    <input type="text" id="link" placeholder="Paste server / drive link">
+
+    <!-- Teacher -->
+    <label for="teacher">Teacher Concerned</label>
+    <select id="teacher" required></select>
+
+    <!-- Submit -->
+    <button type="submit">Save Entry</button>
+
+  </form>
+
+</div>
+
+<!-- ===== DATA TABLE ===== -->
+<table id="dataTable">
+  <thead>
+    <tr>
+      <th>Criteria</th>
+      <th>Metric</th>
+      <th>Description</th>
+      <th>Department</th>
+      <th>AY 22–23</th>
+      <th>AY 23–24</th>
+      <th>AY 24–25</th>
+      <th>Teacher</th>
+    </tr>
+  </thead>
+  <tbody>
+    <!-- Filled dynamically -->
+  </tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
